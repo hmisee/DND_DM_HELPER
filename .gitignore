@@ -20,6 +20,7 @@ venv/
 # Data (keep structure, ignore generated files)
 data/*.db
 data/*.json
+data/sessions/
 !data/.gitkeep
 
 # OS
